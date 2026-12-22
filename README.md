@@ -1,4 +1,16 @@
+# 💫 Hi 👋, I'm Ravi Singh
+**A passionate Data Scientist || Bsc.CS Graduate ||**
 
+Email Me 👉 ✉️ **ravisingh15r@gmail.com** For Collaboration/Project or Anything Else. 😊😊
+
+- 🔭 **I'm currently working on:** Data Analytics projects and exploring real-world datasets.
+- 🌱 **I'm currently learning:** Python, SQL, Power BI, Tableau, Machine Learning & Data Science.
+- 👯 **I'm looking to collaborate on:** Data Analysis, Data Visualization and Machine Learning projects.
+- 🤔 **I'm looking for help with:** Improving my Data Science skills and working on real-world projects.
+- 💬 **Ask me about:** Python, SQL, Excel, Power BI, Data Analytics and Technology.
+- 📫 **How to reach me:** ravisingh15r@gmail.com
+- 😄 **Pronouns:** Ravi Singh
+- ⚡ **Fun fact:** I love exploring technology, solving problems and turning data into insights!
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/whoisravisingh._) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/linkedin.com/in/ravi-singh) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ravisingh15r@gmail.com) 
 
